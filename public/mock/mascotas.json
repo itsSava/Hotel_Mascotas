@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Max",
+    "especie": "Perro",
+    "raza": "Labrador Retriever",
+    "edad": 4,
+    "peso": 30.5,
+    "observaciones": "Sociable, necesita caminatas diarias.",
+    "duenoId": 1,
+    "habitacionId": 1,
+    "cuidadorId": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Luna",
+    "especie": "Gato",
+    "raza": "Persa",
+    "edad": 3,
+    "peso": 4.2,
+    "observaciones": "Evitar ambientes ruidosos.",
+    "duenoId": 2,
+    "habitacionId": 5,
+    "cuidadorId": 5
+  },
+  {
+    "id": 3,
+    "nombre": "Rocky",
+    "especie": "Perro",
+    "raza": "Bulldog Inglés",
+    "edad": 5,
+    "peso": 25.0,
+    "observaciones": "Problemas respiratorios leves.",
+    "duenoId": 3,
+    "habitacionId": 3,
+    "cuidadorId": 4
+  },
+  {
+    "id": 4,
+    "nombre": "Coco",
+    "especie": "Ave",
+    "raza": "Cacatúa",
+    "edad": 2,
+    "peso": 0.9,
+    "observaciones": "Habla algunas palabras.",
+    "duenoId": 4,
+    "habitacionId": 3,
+    "cuidadorId": 3
+  },
+  {
+    "id": 5,
+    "nombre": "Nina",
+    "especie": "Conejo",
+    "raza": "Mini Lop",
+    "edad": 1,
+    "peso": 2.1,
+    "observaciones": "Timidez ante extraños.",
+    "duenoId": 5,
+    "habitacionId": 3,
+    "cuidadorId": 2
+  },
+  {
+    "id": 6,
+    "nombre": "Toby",
+    "especie": "Perro",
+    "raza": "Beagle",
+    "edad": 2,
+    "peso": 10.3,
+    "observaciones": "Requiere ejercicio constante.",
+    "duenoId": 1,
+    "habitacionId": 3,
+    "cuidadorId": 1
+  },
+  {
+    "id": 7,
+    "nombre": "Misha",
+    "especie": "Gato",
+    "raza": "Siamés",
+    "edad": 4,
+    "peso": 3.8,
+    "observaciones": "Alergia leve al polvo.",
+    "duenoId": 2,
+    "habitacionId": 5,
+    "cuidadorId": 5
+  },
+  {
+    "id": 8,
+    "nombre": "Zeus",
+    "especie": "Perro",
+    "raza": "Pastor Alemán",
+    "edad": 6,
+    "peso": 35.0,
+    "observaciones": "Entrenado para obediencia básica.",
+    "duenoId": 3,
+    "habitacionId": 1,
+    "cuidadorId": 1
+  },
+  {
+    "id": 9,
+    "nombre": "Kiwi",
+    "especie": "Ave",
+    "raza": "Canario",
+    "edad": 1,
+    "peso": 0.2,
+    "observaciones": "Canta por las mañanas.",
+    "duenoId": 4,
+    "habitacionId": 3,
+    "cuidadorId": 3
+  },
+  {
+    "id": 10,
+    "nombre": "Bella",
+    "especie": "Perro",
+    "raza": "Pomerania",
+    "edad": 2,
+    "peso": 4.0,
+    "observaciones": "Se asusta fácilmente con ruidos fuertes.",
+    "duenoId": 5,
+    "habitacionId": 1,
+    "cuidadorId": 4
+  }
+]

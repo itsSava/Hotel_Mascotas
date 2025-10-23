@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "numero": "H-101",
+    "tipo": "individual",
+    "capacidad": 1,
+    "estado": "ocupada",
+    "precioDiario": 80000,
+    "observaciones": "Habitación con ventilación natural."
+  },
+  {
+    "id": 2,
+    "numero": "H-102",
+    "tipo": "individual",
+    "capacidad": 1,
+    "estado": "disponible",
+    "precioDiario": 85000,
+    "observaciones": "Incluye cama ortopédica."
+  },
+  {
+    "id": 3,
+    "numero": "H-201",
+    "tipo": "compartida",
+    "capacidad": 3,
+    "estado": "ocupada",
+    "precioDiario": 60000,
+    "observaciones": "Área común para perros pequeños."
+  },
+  {
+    "id": 4,
+    "numero": "H-202",
+    "tipo": "VIP",
+    "capacidad": 1,
+    "estado": "disponible",
+    "precioDiario": 120000,
+    "observaciones": "Con aire acondicionado y cámara."
+  },
+  {
+    "id": 5,
+    "numero": "H-301",
+    "tipo": "compartida",
+    "capacidad": 2,
+    "estado": "ocupada",
+    "precioDiario": 70000,
+    "observaciones": "Área adaptada para gatos."
+  }
+]

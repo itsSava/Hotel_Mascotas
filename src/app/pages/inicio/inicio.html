@@ -1,0 +1,39 @@
+<div class="container">
+      <header>
+        <h1>Página de Inicio</h1>
+        <button (click)="volverInicial()" class="btn-back">
+          ← Volver
+        </button>
+      </header>
+
+      <div class="content">
+        <div class="section">
+          <h2>Datos del archivo Mock</h2>
+          
+          @if (loading) {
+            <div  class="loading">
+                  Cargando datos...
+            </div>
+          }
+          
+          @if (error) {
+            <div  class="error">
+              {{ error }}
+            </div>}
+          
+          @if (mockData && !loading) {
+            
+            <div class="data-display">
+              @for (item of mockData; track $index;let index= $index) {
+                <span>{{ item.nombreCompleto +"-"+ item.documento}}</span><br/>
+              }
+            </div>
+          }
+          
+
+          <button (click)="cargarDatos()" class="btn-primary">
+            Cargar Datos Mock
+          </button>
+        </div>
+      </div>
+    </div>

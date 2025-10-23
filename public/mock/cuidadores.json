@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nombreCompleto": "Juan Pérez",
+    "documento": "900123456",
+    "telefono": "3101234567",
+    "correo": "juan.perez@hotelpet.com",
+    "turno": "mañana",
+    "especialidad": "Perros grandes"
+  },
+  {
+    "id": 2,
+    "nombreCompleto": "Carolina Ríos",
+    "documento": "901234567",
+    "telefono": "3202345678",
+    "correo": "carolina.rios@hotelpet.com",
+    "turno": "tarde",
+    "especialidad": "Gatos y pequeños mamíferos"
+  },
+  {
+    "id": 3,
+    "nombreCompleto": "Luis Herrera",
+    "documento": "902345678",
+    "telefono": "3113456789",
+    "correo": "luis.herrera@hotelpet.com",
+    "turno": "noche",
+    "especialidad": "Aves y reptiles"
+  },
+  {
+    "id": 4,
+    "nombreCompleto": "Sandra Molina",
+    "documento": "903456789",
+    "telefono": "3124567890",
+    "correo": "sandra.molina@hotelpet.com",
+    "turno": "mañana",
+    "especialidad": "Perros pequeños"
+  },
+  {
+    "id": 5,
+    "nombreCompleto": "Felipe Rueda",
+    "documento": "904567890",
+    "telefono": "3135678901",
+    "correo": "felipe.rueda@hotelpet.com",
+    "turno": "tarde",
+    "especialidad": "Gatos y conejos"
+  }
+]
